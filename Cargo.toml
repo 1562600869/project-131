@@ -1,0 +1,10 @@
+[package]
+name = "clipboard-history"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+arboard = "3"
+tray-item = "0.10"
+chrono = "0.4"
