@@ -1,0 +1,9 @@
+[package]
+name = "clipboard-history"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.28"
+arboard = "3"
+tray-icon = "0.14"
